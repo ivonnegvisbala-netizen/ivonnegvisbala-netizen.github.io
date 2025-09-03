@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Store Makeup</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel ="icon" href="img/makeup0.jpg">
+	<link rel ="stylesheet" type="text/css" href="css/style.css">
+
+</head>
+<body>
+	<header>
+		<nav>	
+			<ul class="nav justify-content-center">
+			  <li class="nav-item">
+				<a class="nav-link active" aria-current="page" href="Index.HTML">Home</a>
+			  </li>
+			  <li class="nav-item">
+			    <a class="nav-link" href="Products.HTML">Products</a>
+			  </li>
+			  <li class="nav-item">
+			    <a class="nav-link" href="How buy.HTML">How buy</a>
+			  </li>
+			  <li class="nav-item">
+			    <a class="nav-link" href="About.HTML">About us</a>
+			  </li>
+			  <li class="nav-item">
+			    <a class="nav-link" href="Contact.HTML">Contact</a>
+			  </li>
+			  <li class="nav-item">
+			    <a class="nav-link disabled" aria-disabled="true">Store Makeup</a>
+			  </li>
+			</ul>
+		</nav>
+    <h1 id="titulo">MAKEUP FOR THE DAY</h1>
+</header>
+
+<!-- Contenido principal --> 
+<main>
+  <br>
+	<h2 id="titulo5">PRODUCT LINE</h2>
+  <div class="card">
+  <div class="card-body">
+    <h3 id="texto1">Discover our makeup collection designed to enhance your natural beauty. Find shades, textures, and finishes to suit your style, from the subtlest to the boldest. Each product is designed to bring out your best side and make you feel unique on every occasion.</h3>
+  </div>
+</div>
+	<br>
+  <br>
+	<section>
+	<h3 id="titulo4">EYE OF MAKEUP</h3>
+<div class="fila-productos">
+  <br>
+  <br>
+  <!--1-->
+  <div class="producto">
+    <br>
+    <!-- Checkbox oculto -->
+    <input type="checkbox" id="modal1" hidden>
+    <label for="modal1" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa3.jpg" width="200" alt="Eyeshadow">
+        <p class="texto">EYESHADOW</p>
+        <p class="prices">$55.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal1" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa3.jpg" width="200" alt="Eyeshadow">
+        <h2>EYESHADOW</h2>
+        <p class="prices">$55.000 COP</p>
+        <p>Eyeshadow palette with intense, long-lasting colors for all skin types.<p>
+        <label for="modal1" class="cerrar">Close</label>
+      </div>
+    </div>
+  </div>
+
+  <!--2-->
+  <div class="producto">
+    <br>
+    <input type="checkbox" id="modal2" hidden>
+    <label for="modal2" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa4.jpg" width="200" height="225" alt="Eyes of set">
+        <p class="texto">EYES OF SET</p>
+        <p class="prices">$65.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal2" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa4.jpg" width="100%" alt="Eyeshadow">
+        <h2>EYES OF SET</h2>
+        <p class="prices">$65.000 COP</p>
+        <p>Eye makeup set, including eyeliner, black eyeliner, and mascara.</p>
+        <label for="modal2" class="cerrar">Close</label>
+      </div>
+    </div>
+  </div>
+</div>
+ <br>
+<h3 id="titulo4">LIPSTICK</h3>
+<div class="fila-productos">
+  <br>
+  <!--3-->
+  <div class="producto">
+    <br>
+    <!-- Checkbox oculto -->
+    <input type="checkbox" id="modal3" hidden>
+    <label for="modal3" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa5.jpg" width="200" height="215" alt="Lipstick">
+        <p class="texto">GOLDEN LIPSTICK</p>
+        <p class="prices">$25.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal3" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa5.jpg" width="100%" alt="Lipstick">
+        <h2>LIPSTICK</h2>
+        <p class="prices">$25.000 COP</p>
+        <p>Gold-plated lipstick with a sophisticated design.
+        Available in shades: Red, Nude, Pink, and Purple.</p>
+        <label for="modal3" class="cerrar">Close</label>
+      </div>
+    </div>
+  </div>
+
+  <!--4-->
+  <div class="producto">
+    <br>
+    <input type="checkbox" id="modal4" hidden>
+    <label for="modal4" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa6.jpg" width="200" alt="Lipstick Wicked">
+        <p class="texto">LIPSTICK "WICKED"</p>
+        <p class="prices">$35.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal4" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa6.jpg" width="100%" alt="Lipstick Wicked">
+        <h2>LIPSTICK WICKED</h2>
+        <p class="prices">$35.000 COP</p>
+        <p>Liquid lipstick with a brush application, featuring a packaging design inspired by the musical "Wicked."
+        Available in Magenta</p>
+        <label for="modal4" class="cerrar">Close</label>
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+<h3 id="titulo4">FOUNDATION & BRONZER</h3>
+<div class="fila-productos">
+  <br>
+  <!--5-->
+  <div class="producto">
+    <br>
+    <!-- Checkbox oculto -->
+    <input type="checkbox" id="modal5" hidden>
+    <label for="modal5" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa1.jpg" width="200" alt="Foundation">
+        <p class="texto">FOUNDATION</p>
+        <p class="prices">$28.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal5" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa1.jpg" width="100%" alt="FOUNDATION">
+        <h2>FOUNDATION</h2>
+        <p class="prices">$28.000 COP</p>
+        <p>Foundation to even out skin tone and cover imperfections.
+        Available in shades: 1, 2, or 3.</p>
+        <label for="modal5" class="cerrar">Close</label>
+      </div>
+    </div>
+  </div>
+
+  <!--6-->
+  <div class="producto">
+    <br>
+    <input type="checkbox" id="modal6" hidden>
+    <label for="modal6" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa2.jpg" width="200" height="200" alt="BRONZER">
+        <p class="texto">BRONZER</p>
+        <p class="prices">$35.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal6" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa2.jpg" width="100%" alt="BRONZER">
+        <h2>BRONZER</h2>
+        <p class="prices">$35.000 COP</p>
+        <p>Long-lasting powder bronzer that enhances your face with a healthy and natural glow.
+        Available in light, medium, and dark tones.</p>
+        <label for="modal6" class="cerrar">Close</label>
+        </div>
+      </div>
+    </div>
+  </div>
+ <br>
+<h3 id="titulo4">SKINCARE PRODUCTS</h3>
+<div class="fila-productos">
+  <br>
+  <!--7-->
+  <div class="producto">
+    <br>
+    <!-- Checkbox oculto -->
+    <input type="checkbox" id="modal7" hidden>
+    <label for="modal7" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa9.jpg" width="200" alt="SKINCARE SET">
+        <p class="texto">SKINCARE SET</p>
+        <p class="prices">$65.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal7" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa9.jpg" width="100%" alt="SKINCARE SET">
+        <h2>SKINCARE SET</h2>
+        <p class="prices">$95.000 COP</p>
+        <p>Skincare set for combination skin.
+        Includes: Cleansing soap, moisturizer, blemish cream, hydrating serum, exfoliating cream, makeup remover, and cleansing mask.</p>
+        <label for="modal7" class="cerrar">Close</label>
+      </div>
+    </div>
+  </div>
+
+  <!--8-->
+  <div class="producto">
+    <br>
+    <input type="checkbox" id="modal8" hidden>
+    <label for="modal8" style="cursor:pointer;">
+      <div style="text-align: center;">
+        <img class="img" src="img/makeupa10.jpg" width="200" height="200" alt="Masks">
+        <p class="texto">MASCARILLAS FRUTALES X UND</p>
+        <p class="prices">$4.000 COP</p>
+      </div>
+    </label>
+    <div class="modal">
+      <label for="modal8" class="modal-fondo"></label>
+      <div class="modal-contenido">
+        <img src="img/makeupa10.jpg" width="100%" alt="Masks">
+        <h2>MASCARILLAS FRUTALES X UND</h2>
+        <p class="prices">$4.000 COP</p>
+        <p>Fruity-scented masks with cleansing, moisturizing, and soothing properties.</p>
+        <label for="modal8" class="cerrar">Cerrar</label>
+        </div>
+      </div>
+    </div>
+  </div>
+	</section>
+	</main>
+<section class="reviews">
+  <h2 id="titulo4">What Our Customers Say</h2>
+  <br>
+  <div class="review-cards">
+    <div class="review">
+      <p>"Amazing products! The lipstick lasts all day and the colors are beautiful. I loved!</p>
+      <strong>- Catherin Ibarguen</strong>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+    <br>
+    <div class="review">
+      <p>"The skincare line has transformed my skin. Totally recommend it!"</p>
+      <strong>- Sabrina Carpenter</strong>
+      <span>⭐⭐⭐⭐⭐</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+ <p>&copy; 2025 Store Makeup</p>
+</footer>
+
+</body>
+</html>
